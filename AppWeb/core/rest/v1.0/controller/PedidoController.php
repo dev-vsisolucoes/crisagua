@@ -280,8 +280,8 @@ class PedidoController implements DBAction {
 
         $expression = "SELECT *, cliente.AN_NOME_FANTASIA AS CLIENTE, vendedor.AN_NOME AS VENDEDOR, cliente.AN_EMAIL AS EMAIL ";
         $expression .= "FROM tbbp ";
-        $expression .= "LEFT JOIN tban AS cliente ON cliente.CompanyId=BP_FILIAL AND cliente.AN_CODIGO=BP_COD_CLI_FOR ";
-        $expression .= "LEFT JOIN tban AS vendedor ON vendedor.CompanyId=BP_FILIAL AND vendedor.AN_CODIGO=BP_COD_COMP_VEND ";
+        $expression .= "LEFT JOIN tban AS cliente ON cliente.AN_FILIAL=BP_FILIAL AND cliente.AN_CODIGO=BP_COD_CLI_FOR ";
+        $expression .= "LEFT JOIN tban AS vendedor ON vendedor.AN_FILIAL=BP_FILIAL AND vendedor.AN_CODIGO=BP_COD_COMP_VEND ";
         $expression .= "WHERE 1=1 AND  BP_DT_EMISSAO >= '2021-01-01'";
 
         if ($usuarioBO->SYSAQ_PARCEIRO_ID != null) {
