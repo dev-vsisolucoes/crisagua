@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "WSL": {
+      "commandName": "WSL2",
+      "distributionName": ""
+    },
+    "CrisAgua.Tasks": {
+      "commandName": "Project"
+    }
+  }
+}

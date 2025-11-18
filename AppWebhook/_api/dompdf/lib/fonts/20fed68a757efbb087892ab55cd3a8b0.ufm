@@ -1,0 +1,255 @@
+StartFontMetrics 4.1
+Notice Converted by PHP-font-lib
+Comment https://github.com/PhenX/php-font-lib
+EncodingScheme FontSpecific
+Copyright Copyright (c) 2013 by S-Core Co., Ltd.. All rights reserved.
+FontName CoreSansMW01-35Light
+FontSubfamily Regular
+UniqueID webfonts.fonts.com:Core Sans M W01 35 Light:2014
+FullName Core Sans M W01 35 Light
+Version Version 1.1
+PostScriptName CoreSansMW01-35Light
+Trademark Core Sans M 35 Light is a trademark of S-Core Co., Ltd..
+Manufacturer S-Core Co., Ltd.
+Designer Lee, Hyun-Seung ; Hahm, Dae-Hoon ; Ham, Min-Joo
+Description Copyright (c) 2013 by S-Core Co., Ltd.. All rights reserved.
+FontVendorURL http://www.s-core.co.kr
+FontDesignerURL http://www.s-core.co.kr
+LicenseURL http://www.s-core.co.kr
+Weight Medium
+ItalicAngle 0
+IsFixedPitch false
+UnderlineThickness 50
+UnderlinePosition -232
+FontHeightOffset 0
+Ascender 948
+Descender -243
+FontBBox -49 -243 1000 948
+StartCharMetrics 225
+U 0 ; WX 0 ; N uni0008 ; G 3
+U 2 ; WX 0 ; N uni0002 ; G 4
+U 8 ; WX 0 ; N uni0008 ; G 3
+U 9 ; WX 237 ; N uni0009 ; G 5
+U 10 ; WX 0 ; N uni000A ; G 6
+U 13 ; WX 237 ; N uni0009 ; G 5
+U 29 ; WX 0 ; N uni0008 ; G 3
+U 32 ; WX 300 ; N space ; G 7
+U 33 ; WX 257 ; N exclam ; G 8
+U 34 ; WX 464 ; N quotedbl ; G 9
+U 35 ; WX 680 ; N numbersign ; G 10
+U 36 ; WX 536 ; N dollar ; G 11
+U 37 ; WX 877 ; N percent ; G 12
+U 38 ; WX 721 ; N ampersand ; G 13
+U 39 ; WX 272 ; N quotesingle ; G 14
+U 40 ; WX 389 ; N parenleft ; G 15
+U 41 ; WX 389 ; N parenright ; G 16
+U 42 ; WX 624 ; N asterisk ; G 17
+U 43 ; WX 618 ; N plus ; G 18
+U 44 ; WX 254 ; N comma ; G 19
+U 45 ; WX 432 ; N hyphen ; G 20
+U 46 ; WX 254 ; N period ; G 21
+U 47 ; WX 476 ; N slash ; G 22
+U 48 ; WX 532 ; N zero ; G 23
+U 49 ; WX 532 ; N one ; G 24
+U 50 ; WX 532 ; N two ; G 25
+U 51 ; WX 532 ; N three ; G 26
+U 52 ; WX 532 ; N four ; G 27
+U 53 ; WX 532 ; N five ; G 28
+U 54 ; WX 532 ; N six ; G 29
+U 55 ; WX 532 ; N seven ; G 30
+U 56 ; WX 532 ; N eight ; G 31
+U 57 ; WX 532 ; N nine ; G 32
+U 58 ; WX 254 ; N colon ; G 33
+U 59 ; WX 254 ; N semicolon ; G 34
+U 60 ; WX 618 ; N less ; G 35
+U 61 ; WX 618 ; N equal ; G 36
+U 62 ; WX 618 ; N greater ; G 37
+U 63 ; WX 482 ; N question ; G 38
+U 64 ; WX 849 ; N at ; G 39
+U 65 ; WX 606 ; N A ; G 40
+U 66 ; WX 629 ; N B ; G 41
+U 67 ; WX 555 ; N C ; G 42
+U 68 ; WX 656 ; N D ; G 43
+U 69 ; WX 562 ; N E ; G 44
+U 70 ; WX 547 ; N F ; G 45
+U 71 ; WX 653 ; N G ; G 46
+U 72 ; WX 664 ; N H ; G 47
+U 73 ; WX 276 ; N I ; G 48
+U 74 ; WX 422 ; N J ; G 49
+U 75 ; WX 592 ; N K ; G 50
+U 76 ; WX 522 ; N L ; G 51
+U 77 ; WX 806 ; N M ; G 52
+U 78 ; WX 679 ; N N ; G 53
+U 79 ; WX 680 ; N O ; G 54
+U 80 ; WX 598 ; N P ; G 55
+U 81 ; WX 680 ; N Q ; G 56
+U 82 ; WX 621 ; N R ; G 57
+U 83 ; WX 536 ; N S ; G 58
+U 84 ; WX 520 ; N T ; G 59
+U 85 ; WX 686 ; N U ; G 60
+U 86 ; WX 606 ; N V ; G 61
+U 87 ; WX 904 ; N W ; G 62
+U 88 ; WX 583 ; N X ; G 63
+U 89 ; WX 584 ; N Y ; G 64
+U 90 ; WX 572 ; N Z ; G 65
+U 91 ; WX 390 ; N bracketleft ; G 66
+U 92 ; WX 476 ; N backslash ; G 67
+U 93 ; WX 390 ; N bracketright ; G 68
+U 94 ; WX 576 ; N asciicircum ; G 69
+U 95 ; WX 500 ; N underscore ; G 70
+U 96 ; WX 386 ; N grave ; G 71
+U 97 ; WX 566 ; N a ; G 72
+U 98 ; WX 579 ; N b ; G 73
+U 99 ; WX 498 ; N c ; G 74
+U 100 ; WX 579 ; N d ; G 75
+U 101 ; WX 555 ; N e ; G 76
+U 102 ; WX 360 ; N f ; G 77
+U 103 ; WX 579 ; N g ; G 78
+U 104 ; WX 585 ; N h ; G 79
+U 105 ; WX 252 ; N i ; G 80
+U 106 ; WX 255 ; N j ; G 81
+U 107 ; WX 526 ; N k ; G 82
+U 108 ; WX 300 ; N l ; G 83
+U 109 ; WX 815 ; N m ; G 84
+U 110 ; WX 585 ; N n ; G 85
+U 111 ; WX 566 ; N o ; G 86
+U 112 ; WX 579 ; N p ; G 87
+U 113 ; WX 579 ; N q ; G 88
+U 114 ; WX 397 ; N r ; G 89
+U 115 ; WX 466 ; N s ; G 90
+U 116 ; WX 407 ; N t ; G 91
+U 117 ; WX 590 ; N u ; G 92
+U 118 ; WX 522 ; N v ; G 93
+U 119 ; WX 774 ; N w ; G 94
+U 120 ; WX 528 ; N x ; G 95
+U 121 ; WX 590 ; N y ; G 96
+U 122 ; WX 493 ; N z ; G 97
+U 123 ; WX 453 ; N braceleft ; G 98
+U 124 ; WX 286 ; N bar ; G 99
+U 125 ; WX 453 ; N braceright ; G 100
+U 126 ; WX 618 ; N asciitilde ; G 101
+U 160 ; WX 300 ; N uni00A0 ; G 102
+U 161 ; WX 257 ; N exclamdown ; G 103
+U 162 ; WX 498 ; N cent ; G 104
+U 163 ; WX 578 ; N sterling ; G 105
+U 164 ; WX 698 ; N currency ; G 106
+U 165 ; WX 544 ; N yen ; G 107
+U 166 ; WX 286 ; N brokenbar ; G 108
+U 167 ; WX 471 ; N section ; G 109
+U 168 ; WX 386 ; N dieresis ; G 110
+U 169 ; WX 838 ; N copyright ; G 111
+U 170 ; WX 436 ; N ordfeminine ; G 112
+U 171 ; WX 528 ; N guillemotleft ; G 113
+U 172 ; WX 618 ; N logicalnot ; G 114
+U 173 ; WX 432 ; N uni00AD ; G 115
+U 174 ; WX 838 ; N registered ; G 116
+U 175 ; WX 386 ; N macron ; G 117
+U 176 ; WX 408 ; N degree ; G 118
+U 177 ; WX 618 ; N plusminus ; G 119
+U 178 ; WX 388 ; N uni00B2 ; G 120
+U 179 ; WX 388 ; N uni00B3 ; G 121
+U 180 ; WX 386 ; N acute ; G 122
+U 181 ; WX 590 ; N mu ; G 123
+U 182 ; WX 565 ; N paragraph ; G 124
+U 183 ; WX 254 ; N periodcentered ; G 125
+U 184 ; WX 386 ; N cedilla ; G 126
+U 185 ; WX 388 ; N uni00B9 ; G 127
+U 186 ; WX 436 ; N ordmasculine ; G 128
+U 187 ; WX 528 ; N guillemotright ; G 129
+U 188 ; WX 927 ; N onequarter ; G 130
+U 189 ; WX 927 ; N onehalf ; G 131
+U 190 ; WX 927 ; N threequarters ; G 132
+U 191 ; WX 482 ; N questiondown ; G 133
+U 192 ; WX 606 ; N Agrave ; G 134
+U 193 ; WX 606 ; N Aacute ; G 135
+U 194 ; WX 606 ; N Acircumflex ; G 136
+U 195 ; WX 606 ; N Atilde ; G 137
+U 196 ; WX 606 ; N Adieresis ; G 138
+U 197 ; WX 606 ; N Aring ; G 139
+U 198 ; WX 862 ; N AE ; G 140
+U 199 ; WX 555 ; N Ccedilla ; G 141
+U 200 ; WX 562 ; N Egrave ; G 142
+U 201 ; WX 562 ; N Eacute ; G 143
+U 202 ; WX 562 ; N Ecircumflex ; G 144
+U 203 ; WX 562 ; N Edieresis ; G 145
+U 204 ; WX 276 ; N Igrave ; G 146
+U 205 ; WX 276 ; N Iacute ; G 147
+U 206 ; WX 276 ; N Icircumflex ; G 148
+U 207 ; WX 276 ; N Idieresis ; G 149
+U 208 ; WX 656 ; N Eth ; G 150
+U 209 ; WX 679 ; N Ntilde ; G 151
+U 210 ; WX 680 ; N Ograve ; G 152
+U 211 ; WX 680 ; N Oacute ; G 153
+U 212 ; WX 680 ; N Ocircumflex ; G 154
+U 213 ; WX 680 ; N Otilde ; G 155
+U 214 ; WX 680 ; N Odieresis ; G 156
+U 215 ; WX 618 ; N multiply ; G 157
+U 216 ; WX 680 ; N Oslash ; G 158
+U 217 ; WX 686 ; N Ugrave ; G 159
+U 218 ; WX 686 ; N Uacute ; G 160
+U 219 ; WX 686 ; N Ucircumflex ; G 161
+U 220 ; WX 686 ; N Udieresis ; G 162
+U 221 ; WX 584 ; N Yacute ; G 163
+U 222 ; WX 598 ; N Thorn ; G 164
+U 223 ; WX 563 ; N germandbls ; G 165
+U 224 ; WX 566 ; N agrave ; G 166
+U 225 ; WX 566 ; N aacute ; G 167
+U 226 ; WX 566 ; N acircumflex ; G 168
+U 227 ; WX 566 ; N atilde ; G 169
+U 228 ; WX 566 ; N adieresis ; G 170
+U 229 ; WX 566 ; N aring ; G 171
+U 230 ; WX 854 ; N ae ; G 172
+U 231 ; WX 498 ; N ccedilla ; G 173
+U 232 ; WX 555 ; N egrave ; G 174
+U 233 ; WX 555 ; N eacute ; G 175
+U 234 ; WX 555 ; N ecircumflex ; G 176
+U 235 ; WX 555 ; N edieresis ; G 177
+U 236 ; WX 252 ; N igrave ; G 178
+U 237 ; WX 252 ; N iacute ; G 179
+U 238 ; WX 252 ; N icircumflex ; G 180
+U 239 ; WX 252 ; N idieresis ; G 181
+U 240 ; WX 604 ; N eth ; G 182
+U 241 ; WX 585 ; N ntilde ; G 183
+U 242 ; WX 566 ; N ograve ; G 184
+U 243 ; WX 566 ; N oacute ; G 185
+U 244 ; WX 566 ; N ocircumflex ; G 186
+U 245 ; WX 566 ; N otilde ; G 187
+U 246 ; WX 566 ; N odieresis ; G 188
+U 247 ; WX 618 ; N divide ; G 189
+U 248 ; WX 566 ; N oslash ; G 190
+U 249 ; WX 590 ; N ugrave ; G 191
+U 250 ; WX 590 ; N uacute ; G 192
+U 251 ; WX 590 ; N ucircumflex ; G 193
+U 252 ; WX 590 ; N udieresis ; G 194
+U 253 ; WX 590 ; N yacute ; G 195
+U 254 ; WX 579 ; N thorn ; G 196
+U 255 ; WX 590 ; N ydieresis ; G 197
+U 338 ; WX 863 ; N OE ; G 198
+U 339 ; WX 900 ; N oe ; G 199
+U 352 ; WX 536 ; N Scaron ; G 200
+U 353 ; WX 466 ; N scaron ; G 201
+U 376 ; WX 584 ; N Ydieresis ; G 202
+U 381 ; WX 572 ; N Zcaron ; G 203
+U 382 ; WX 493 ; N zcaron ; G 204
+U 402 ; WX 360 ; N florin ; G 205
+U 710 ; WX 386 ; N circumflex ; G 206
+U 732 ; WX 386 ; N tilde ; G 207
+U 8211 ; WX 500 ; N endash ; G 208
+U 8212 ; WX 1000 ; N emdash ; G 209
+U 8216 ; WX 254 ; N quoteleft ; G 210
+U 8217 ; WX 254 ; N quoteright ; G 211
+U 8218 ; WX 254 ; N quotesinglbase ; G 212
+U 8220 ; WX 406 ; N quotedblleft ; G 213
+U 8221 ; WX 406 ; N quotedblright ; G 214
+U 8222 ; WX 406 ; N quotedblbase ; G 215
+U 8224 ; WX 584 ; N dagger ; G 216
+U 8225 ; WX 584 ; N daggerdbl ; G 217
+U 8226 ; WX 451 ; N bullet ; G 218
+U 8230 ; WX 762 ; N ellipsis ; G 219
+U 8240 ; WX 972 ; N perthousand ; G 220
+U 8249 ; WX 344 ; N guilsinglleft ; G 221
+U 8250 ; WX 344 ; N guilsinglright ; G 222
+U 8364 ; WX 555 ; N Euro ; G 223
+U 8482 ; WX 656 ; N trademark ; G 224
+EndCharMetrics
+EndFontMetrics

@@ -1,0 +1,32 @@
+BP_COD_CLI_FOR 			= $pedido->cabecalho->codigo_cliente	
+BP_COD_COMP_VEND 		= $pedido->informacoes_adicionais->codVend
+BP_COD_TRANSP 			= $pedido->frete->codigo_transportadora
+BP_VOLUMES 			= $pedido->frete->quantidade_volumes
+BP_COD_COND_PGTO 		= $pedido->cabecalho->codigo_parcela
+BP_COD_FORMA_PGTO 		= $pedido->informacoes_adicionais->codigo_conta_corrente
+BP_COD_CENARIO_IMP 		= $pedido->cabecalho->codigo_cenario_impostos
+BP_NUM_PED 			= $pedido->cabecalho->numero_pedido
+BP_DT_EMISSAO 			= $pedido->infoCadastro->dInc
+BP_DT_ENTREGA 			= $pedido->cabecalho->data_previsao
+BP_PESO_BRUTO 			= $pedido->frete->peso_bruto
+BP_PESO_LIQUIDO 		= $pedido->frete->peso_liquido
+BP_PARCELAS			= $pedido->lista_parcelas->parcela
+BP_OBS 				= $pedido->observacoes->obs_venda
+BP_VL_PROD 			= $pedido->total_pedido->valor_mercadorias
+BP_VL_FRETE 			= $pedido->frete->valor_frete
+BP_VL_OUT_DESP 			= $pedido->frete->outras_despesas
+BP_VL_IPI 			= $pedido->total_pedido->valor_IPI
+BP_VL_ST 			= $pedido->total_pedido->valor_st
+BP_VL_DESC 			= $pedido->total_pedido->valor_descontos
+BP_TOTAL_PEDIDO 		= $pedido->total_pedido->valor_total_pedido
+
+BQ_COD_PRODUTO			= $item->produto->codigo
+BQ_DESCRICAO			= $item->produto->descricao
+BQ_QTD_TOTAL			= $item->produto->quantidade
+BQ_COD_UNID_MEDIDA		= $item->produto->unidade
+BQ_PRC_UNIT			= $item->produto->valor_unitario
+BQ_DESCONTO_VALOR		= $item->produto->valor_desconto
+BQ_COD_NCM			= $item->produto->ncm
+BQ_PRC_TOTAL			= $item->produto->valor_total
+BQ_OBS				= $item->observacao->obs_item
+	

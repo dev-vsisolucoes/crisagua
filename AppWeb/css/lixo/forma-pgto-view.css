@@ -1,0 +1,41 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : Jan 3, 2018, 11:03:54 AM
+    Author     : Valter Batista
+*/
+
+/*
+* Specific styles of signin component
+*/
+
+/*
+ * General styles
+ */
+.btn-separator:after {
+/*    content: ' ';
+    display: block;
+    float: left;
+    background: #ffffff;
+    margin: 0 5px;
+    height: 34px;
+    width: 1px;*/
+}
+
+.container {
+/*    padding-top: 25px;
+    background-color: white;
+    margin: 0 0 0 0px;
+    width: 100%;*/
+} 
+
+.btn-primary, .btn-primary:active, .btn-primary:visited {
+    /*background-color: #5A4A46 !important;*/
+}   
+
+.btn-primary:hover {
+    /*background-color: #f4793b !important;*/
+} 

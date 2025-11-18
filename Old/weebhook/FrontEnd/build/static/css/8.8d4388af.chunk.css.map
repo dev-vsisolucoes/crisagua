@@ -1,0 +1,1 @@
+{"version":3,"sources":["styles.css"],"names":[],"mappings":"AAAA,KACE,qBACF,CAEA,KACE,sBAAuB,CACvB,iBACF","file":"8.8d4388af.chunk.css","sourcesContent":["body {\r\n  background-color: #ffffff;\r\n}\r\n\r\n.App {\r\n  font-family: sans-serif;\r\n  text-align: center;\r\n}\r\n"]}

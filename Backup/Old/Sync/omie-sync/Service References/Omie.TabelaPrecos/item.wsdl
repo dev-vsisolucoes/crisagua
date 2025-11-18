@@ -1,0 +1,482 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tns="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDL" xmlns:s="http://www.w3.org/2001/XMLSchema" targetNamespace="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDL" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema targetNamespace="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDL">
+      <s:complexType name="caracteristicas">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="cTemValidade" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="dDtInicial" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="dDtFinal" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cTemDesconto" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="nDescSugerido" nillable="true" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="nPercDescMax" nillable="true" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="cArredPreco" nillable="true" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="clientes">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="cTodosClientes" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="nCodTag" nillable="true" type="s:integer" />
+          <s:element minOccurs="1" maxOccurs="1" name="cTag" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cUF" nillable="true" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="info">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="dInc" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="hInc" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="uInc" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="dAlt" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="hAlt" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="uAlt" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cImpAPI" nillable="true" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="itemInfo">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="dIncItem" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="hIncItem" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="uIncItem" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="dAltItem" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="hAltItem" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="uAltItem" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cImpAPIItem" nillable="true" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="itensTabela">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="nCodProd" nillable="true" type="s:integer" />
+          <s:element minOccurs="0" maxOccurs="1" name="cCodIntProd" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cCodigoProduto" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cDescricaoProduto" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cNCM" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cEAN" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="nCodFamilia" nillable="true" type="s:integer" />
+          <s:element minOccurs="0" maxOccurs="1" name="cArredPreco" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cTemDesconto" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="nDescMaximo" nillable="true" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="nDescSugerido" nillable="true" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="cManual" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="nPercDesconto" nillable="true" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="nPercAcrescimo" nillable="true" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="nValorCalculado" nillable="true" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="nValorOriginal" nillable="true" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="nValorTabela" nillable="true" type="s:decimal" />
+          <s:element minOccurs="1" maxOccurs="1" name="itemInfo" nillable="true" type="tns:itemInfo" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="itensTabelaArray">
+        <s:complexContent mixed="false">
+          <s:restriction base="soapenc:Array">
+            <s:attribute wsdl:arrayType="tns:itensTabela[]" ref="soapenc:arrayType" />
+          </s:restriction>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="listaTabelaPreco">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="nCodTabPreco" nillable="true" type="s:integer" />
+          <s:element minOccurs="0" maxOccurs="1" name="cCodIntTabPreco" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cNome" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cCodigo" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cAtiva" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cOrigem" nillable="true" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="itensTabela" nillable="true" type="tns:itensTabelaArray" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="listaTabelasPreco">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="nCodTabPreco" nillable="true" type="s:integer" />
+          <s:element minOccurs="0" maxOccurs="1" name="cCodIntTabPreco" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cNome" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cCodigo" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cAtiva" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cOrigem" nillable="true" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="produtos" nillable="true" type="tns:produtos" />
+          <s:element minOccurs="1" maxOccurs="1" name="clientes" nillable="true" type="tns:clientes" />
+          <s:element minOccurs="1" maxOccurs="1" name="outrasInfo" nillable="true" type="tns:outrasInfo" />
+          <s:element minOccurs="1" maxOccurs="1" name="caracteristicas" nillable="true" type="tns:caracteristicas" />
+          <s:element minOccurs="1" maxOccurs="1" name="info" nillable="true" type="tns:info" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="listaTabelasPrecoArray">
+        <s:complexContent mixed="false">
+          <s:restriction base="soapenc:Array">
+            <s:attribute wsdl:arrayType="tns:listaTabelasPreco[]" ref="soapenc:arrayType" />
+          </s:restriction>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="produtos">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="cTodosProdutos" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="nCodFamilia" nillable="true" type="s:integer" />
+          <s:element minOccurs="0" maxOccurs="1" name="cNCM" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="nCodCaract" nillable="true" type="s:integer" />
+          <s:element minOccurs="0" maxOccurs="1" name="cConteudo" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="nCodFornec" nillable="true" type="s:integer" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="outrasInfo">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="nCodOrigTab" nillable="true" type="s:integer" />
+          <s:element minOccurs="0" maxOccurs="1" name="nPercAcrescimo" nillable="true" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="nPercDesconto" nillable="true" type="s:decimal" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="tprAlterarRequest">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="nCodTabPreco" nillable="true" type="s:integer" />
+          <s:element minOccurs="0" maxOccurs="1" name="cCodIntTabPreco" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cNome" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cCodigo" nillable="true" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="produtos" nillable="true" type="tns:produtos" />
+          <s:element minOccurs="1" maxOccurs="1" name="clientes" nillable="true" type="tns:clientes" />
+          <s:element minOccurs="1" maxOccurs="1" name="outrasInfo" nillable="true" type="tns:outrasInfo" />
+          <s:element minOccurs="1" maxOccurs="1" name="caracteristicas" nillable="true" type="tns:caracteristicas" />
+          <s:element minOccurs="0" maxOccurs="1" name="cOrigem" nillable="true" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="tprAlterarResponse">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="nCodTabPreco" nillable="true" type="s:integer" />
+          <s:element minOccurs="0" maxOccurs="1" name="cCodIntTabPreco" nillable="true" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="cCodStatus" nillable="true" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="cDesStatus" nillable="true" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="tprAtivarRequest">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="nCodTabPreco" nillable="true" type="s:integer" />
+          <s:element minOccurs="0" maxOccurs="1" name="cCodIntTabPreco" nillable="true" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="tprAtivarResponse">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="nCodTabPreco" nillable="true" type="s:integer" />
+          <s:element minOccurs="0" maxOccurs="1" name="cCodIntTabPreco" nillable="true" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="cCodStatus" nillable="true" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="cDesStatus" nillable="true" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="tprAtualizarRequest">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="nCodTabPreco" nillable="true" type="s:integer" />
+          <s:element minOccurs="0" maxOccurs="1" name="cCodIntTabPreco" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="nPercAcrescimo" nillable="true" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="nPercDesconto" nillable="true" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="cArredPreco" nillable="true" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="tprAtualizarResponse">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="nCodTabPreco" nillable="true" type="s:integer" />
+          <s:element minOccurs="0" maxOccurs="1" name="cCodIntTabPreco" nillable="true" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="cCodStatus" nillable="true" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="cDesStatus" nillable="true" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="tprConsultarRequest">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="nCodTabPreco" nillable="true" type="s:integer" />
+          <s:element minOccurs="0" maxOccurs="1" name="cCodIntTabPreco" nillable="true" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="tprConsultarResponse">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="nCodTabPreco" nillable="true" type="s:integer" />
+          <s:element minOccurs="0" maxOccurs="1" name="cCodIntTabPreco" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cNome" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cCodigo" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cAtiva" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cOrigem" nillable="true" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="produtos" nillable="true" type="tns:produtos" />
+          <s:element minOccurs="1" maxOccurs="1" name="clientes" nillable="true" type="tns:clientes" />
+          <s:element minOccurs="1" maxOccurs="1" name="outrasInfo" nillable="true" type="tns:outrasInfo" />
+          <s:element minOccurs="1" maxOccurs="1" name="caracteristicas" nillable="true" type="tns:caracteristicas" />
+          <s:element minOccurs="1" maxOccurs="1" name="info" nillable="true" type="tns:info" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="tprExcluirRequest">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="nCodTabPreco" nillable="true" type="s:integer" />
+          <s:element minOccurs="0" maxOccurs="1" name="cCodIntTabPreco" nillable="true" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="tprExcluirResponse">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="nCodTabPreco" nillable="true" type="s:integer" />
+          <s:element minOccurs="0" maxOccurs="1" name="cCodIntTabPreco" nillable="true" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="cCodStatus" nillable="true" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="cDesStatus" nillable="true" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="tprIncluirRequest">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="cCodIntTabPreco" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cNome" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cCodigo" nillable="true" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="produtos" nillable="true" type="tns:produtos" />
+          <s:element minOccurs="1" maxOccurs="1" name="clientes" nillable="true" type="tns:clientes" />
+          <s:element minOccurs="1" maxOccurs="1" name="outrasInfo" nillable="true" type="tns:outrasInfo" />
+          <s:element minOccurs="1" maxOccurs="1" name="caracteristicas" nillable="true" type="tns:caracteristicas" />
+          <s:element minOccurs="0" maxOccurs="1" name="cOrigem" nillable="true" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="tprIncluirResponse">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="nCodTabPreco" nillable="true" type="s:integer" />
+          <s:element minOccurs="0" maxOccurs="1" name="cCodIntTabPreco" nillable="true" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="cCodStatus" nillable="true" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="cDesStatus" nillable="true" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="tprItensListarRequest">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="nPagina" nillable="true" type="s:integer" />
+          <s:element minOccurs="1" maxOccurs="1" name="nRegPorPagina" nillable="true" type="s:integer" />
+          <s:element minOccurs="0" maxOccurs="1" name="cOrdenarPor" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cOrdemDecrescente" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="nCodTabPreco" nillable="true" type="s:integer" />
+          <s:element minOccurs="0" maxOccurs="1" name="cCodIntTabPreco" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="dDtIncDe" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="dDtIncAte" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="dDtAltDe" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="dDtAltAte" nillable="true" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="tprItensListarResponse">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="nPagina" nillable="true" type="s:integer" />
+          <s:element minOccurs="1" maxOccurs="1" name="nTotPaginas" nillable="true" type="s:integer" />
+          <s:element minOccurs="1" maxOccurs="1" name="nRegistros" nillable="true" type="s:integer" />
+          <s:element minOccurs="1" maxOccurs="1" name="nTotRegistros" nillable="true" type="s:integer" />
+          <s:element minOccurs="1" maxOccurs="1" name="listaTabelaPreco" nillable="true" type="tns:listaTabelaPreco" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="tprListarRequest">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="nPagina" nillable="true" type="s:integer" />
+          <s:element minOccurs="1" maxOccurs="1" name="nRegPorPagina" nillable="true" type="s:integer" />
+          <s:element minOccurs="0" maxOccurs="1" name="cOrdenarPor" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cOrdemDecrescente" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="dDtIncDe" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="dDtIncAte" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="dDtAltDe" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="dDtAltAte" nillable="true" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="nCodTag" nillable="true" type="s:integer" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="tprListarResponse">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="nPagina" nillable="true" type="s:integer" />
+          <s:element minOccurs="1" maxOccurs="1" name="nTotPaginas" nillable="true" type="s:integer" />
+          <s:element minOccurs="1" maxOccurs="1" name="nRegistros" nillable="true" type="s:integer" />
+          <s:element minOccurs="1" maxOccurs="1" name="nTotRegistros" nillable="true" type="s:integer" />
+          <s:element minOccurs="1" maxOccurs="1" name="listaTabelasPreco" nillable="true" type="tns:listaTabelasPrecoArray" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="tprSuspenderRequest">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="nCodTabPreco" nillable="true" type="s:integer" />
+          <s:element minOccurs="0" maxOccurs="1" name="cCodIntTabPreco" nillable="true" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="tprSuspenderResponse">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="nCodTabPreco" nillable="true" type="s:integer" />
+          <s:element minOccurs="0" maxOccurs="1" name="cCodIntTabPreco" nillable="true" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="cCodStatus" nillable="true" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="cDesStatus" nillable="true" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="omie_fail">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="code" nillable="true" type="s:integer" />
+          <s:element minOccurs="1" maxOccurs="1" name="description" nillable="true" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="referer" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="fatal" type="s:boolean" />
+        </s:sequence>
+      </s:complexType>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="IncluirTabelaPrecoSoapIn">
+    <wsdl:part name="tprIncluirRequest" type="tns:tprIncluirRequest" />
+  </wsdl:message>
+  <wsdl:message name="IncluirTabelaPrecoSoapOut">
+    <wsdl:part name="tprIncluirResponse" type="tns:tprIncluirResponse" />
+  </wsdl:message>
+  <wsdl:message name="AlterarTabelaPrecoSoapIn">
+    <wsdl:part name="tprAlterarRequest" type="tns:tprAlterarRequest" />
+  </wsdl:message>
+  <wsdl:message name="AlterarTabelaPrecoSoapOut">
+    <wsdl:part name="tprAlterarResponse" type="tns:tprAlterarResponse" />
+  </wsdl:message>
+  <wsdl:message name="ExcluirTabelaPrecoSoapIn">
+    <wsdl:part name="tprExcluirRequest" type="tns:tprExcluirRequest" />
+  </wsdl:message>
+  <wsdl:message name="ExcluirTabelaPrecoSoapOut">
+    <wsdl:part name="tprExcluirResponse" type="tns:tprExcluirResponse" />
+  </wsdl:message>
+  <wsdl:message name="ConsultarTabelaPrecoSoapIn">
+    <wsdl:part name="tprConsultarRequest" type="tns:tprConsultarRequest" />
+  </wsdl:message>
+  <wsdl:message name="ConsultarTabelaPrecoSoapOut">
+    <wsdl:part name="tprConsultarResponse" type="tns:tprConsultarResponse" />
+  </wsdl:message>
+  <wsdl:message name="ListarTabelasPrecoSoapIn">
+    <wsdl:part name="tprListarRequest" type="tns:tprListarRequest" />
+  </wsdl:message>
+  <wsdl:message name="ListarTabelasPrecoSoapOut">
+    <wsdl:part name="tprListarResponse" type="tns:tprListarResponse" />
+  </wsdl:message>
+  <wsdl:message name="ListarTabelaItensSoapIn">
+    <wsdl:part name="tprItensListarRequest" type="tns:tprItensListarRequest" />
+  </wsdl:message>
+  <wsdl:message name="ListarTabelaItensSoapOut">
+    <wsdl:part name="tprItensListarResponse" type="tns:tprItensListarResponse" />
+  </wsdl:message>
+  <wsdl:message name="AtivarTabelaPrecoSoapIn">
+    <wsdl:part name="tprAtivarRequest" type="tns:tprAtivarRequest" />
+  </wsdl:message>
+  <wsdl:message name="AtivarTabelaPrecoSoapOut">
+    <wsdl:part name="tprAtivarResponse" type="tns:tprAtivarResponse" />
+  </wsdl:message>
+  <wsdl:message name="SuspenderTabelaPrecoSoapIn">
+    <wsdl:part name="tprSuspenderRequest" type="tns:tprSuspenderRequest" />
+  </wsdl:message>
+  <wsdl:message name="SuspenderTabelaPrecoSoapOut">
+    <wsdl:part name="tprSuspenderResponse" type="tns:tprSuspenderResponse" />
+  </wsdl:message>
+  <wsdl:message name="AtualizarProdutosSoapIn">
+    <wsdl:part name="tprAtualizarRequest" type="tns:tprAtualizarRequest" />
+  </wsdl:message>
+  <wsdl:message name="AtualizarProdutosSoapOut">
+    <wsdl:part name="tprAtualizarResponse" type="tns:tprAtualizarResponse" />
+  </wsdl:message>
+  <wsdl:portType name="TabelaPrecosSoap">
+    <wsdl:operation name="IncluirTabelaPreco">
+      <wsdl:input message="tns:IncluirTabelaPrecoSoapIn" />
+      <wsdl:output message="tns:IncluirTabelaPrecoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="AlterarTabelaPreco">
+      <wsdl:input message="tns:AlterarTabelaPrecoSoapIn" />
+      <wsdl:output message="tns:AlterarTabelaPrecoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ExcluirTabelaPreco">
+      <wsdl:input message="tns:ExcluirTabelaPrecoSoapIn" />
+      <wsdl:output message="tns:ExcluirTabelaPrecoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ConsultarTabelaPreco">
+      <wsdl:input message="tns:ConsultarTabelaPrecoSoapIn" />
+      <wsdl:output message="tns:ConsultarTabelaPrecoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ListarTabelasPreco">
+      <wsdl:input message="tns:ListarTabelasPrecoSoapIn" />
+      <wsdl:output message="tns:ListarTabelasPrecoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ListarTabelaItens">
+      <wsdl:input message="tns:ListarTabelaItensSoapIn" />
+      <wsdl:output message="tns:ListarTabelaItensSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="AtivarTabelaPreco">
+      <wsdl:input message="tns:AtivarTabelaPrecoSoapIn" />
+      <wsdl:output message="tns:AtivarTabelaPrecoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SuspenderTabelaPreco">
+      <wsdl:input message="tns:SuspenderTabelaPrecoSoapIn" />
+      <wsdl:output message="tns:SuspenderTabelaPrecoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="AtualizarProdutos">
+      <wsdl:input message="tns:AtualizarProdutosSoapIn" />
+      <wsdl:output message="tns:AtualizarProdutosSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="TabelaPrecosSoap" type="tns:TabelaPrecosSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" style="rpc" />
+    <wsdl:operation name="IncluirTabelaPreco">
+      <soap:operation soapAction="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDLIncluirTabelaPreco" />
+      <wsdl:input>
+        <soap:body use="encoded" namespace="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDL" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" parts="tprIncluirRequest" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="encoded" namespace="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDL" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" parts="tprIncluirResponse" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AlterarTabelaPreco">
+      <soap:operation soapAction="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDLAlterarTabelaPreco" />
+      <wsdl:input>
+        <soap:body use="encoded" namespace="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDL" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" parts="tprAlterarRequest" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="encoded" namespace="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDL" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" parts="tprAlterarResponse" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ExcluirTabelaPreco">
+      <soap:operation soapAction="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDLExcluirTabelaPreco" />
+      <wsdl:input>
+        <soap:body use="encoded" namespace="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDL" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" parts="tprExcluirRequest" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="encoded" namespace="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDL" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" parts="tprExcluirResponse" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ConsultarTabelaPreco">
+      <soap:operation soapAction="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDLConsultarTabelaPreco" />
+      <wsdl:input>
+        <soap:body use="encoded" namespace="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDL" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" parts="tprConsultarRequest" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="encoded" namespace="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDL" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" parts="tprConsultarResponse" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ListarTabelasPreco">
+      <soap:operation soapAction="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDLListarTabelasPreco" />
+      <wsdl:input>
+        <soap:body use="encoded" namespace="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDL" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" parts="tprListarRequest" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="encoded" namespace="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDL" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" parts="tprListarResponse" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ListarTabelaItens">
+      <soap:operation soapAction="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDLListarTabelaItens" />
+      <wsdl:input>
+        <soap:body use="encoded" namespace="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDL" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" parts="tprItensListarRequest" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="encoded" namespace="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDL" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" parts="tprItensListarResponse" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AtivarTabelaPreco">
+      <soap:operation soapAction="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDLAtivarTabelaPreco" />
+      <wsdl:input>
+        <soap:body use="encoded" namespace="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDL" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" parts="tprAtivarRequest" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="encoded" namespace="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDL" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" parts="tprAtivarResponse" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SuspenderTabelaPreco">
+      <soap:operation soapAction="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDLSuspenderTabelaPreco" />
+      <wsdl:input>
+        <soap:body use="encoded" namespace="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDL" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" parts="tprSuspenderRequest" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="encoded" namespace="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDL" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" parts="tprSuspenderResponse" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AtualizarProdutos">
+      <soap:operation soapAction="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDLAtualizarProdutos" />
+      <wsdl:input>
+        <soap:body use="encoded" namespace="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDL" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" parts="tprAtualizarRequest" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="encoded" namespace="http://app.omie.com.br/api/v1/produtos/tabelaprecos/?WSDL" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" parts="tprAtualizarResponse" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="TabelaPrecos">
+    <wsdl:port name="TabelaPrecosSoap" binding="tns:TabelaPrecosSoap">
+      <soap:address location="http://app.omie.com.br/api/v1/produtos/tabelaprecos/" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>
