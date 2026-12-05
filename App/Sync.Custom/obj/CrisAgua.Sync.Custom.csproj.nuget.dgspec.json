@@ -32,11 +32,8 @@
         },
         "frameworks": {
           "net472": {
-            "projectReferences": {
-              "E:\\Dev\\VSISolucoes\\Khronus.Framework\\Net\\v2.5.9\\Khronus.Framework.DataAccess.v2.5.9\\Khronus.Framework.DataAccess.v2.5.9.csproj": {
-                "projectPath": "E:\\Dev\\VSISolucoes\\Khronus.Framework\\Net\\v2.5.9\\Khronus.Framework.DataAccess.v2.5.9\\Khronus.Framework.DataAccess.v2.5.9.csproj"
-              }
-            }
+            "framework": "net472",
+            "projectReferences": {}
           }
         },
         "restoreAuditProperties": {
@@ -47,6 +44,7 @@
       },
       "frameworks": {
         "net472": {
+          "framework": "net472",
           "dependencies": {
             "MySql.Data": {
               "target": "Package",
@@ -88,42 +86,6 @@
         "win-x86": {
           "#import": []
         }
-      }
-    },
-    "E:\\Dev\\VSISolucoes\\Khronus.Framework\\Net\\v2.5.9\\Khronus.Framework.Core.v2.5.9\\Khronus.Framework.Core.v2.5.9.csproj": {
-      "restore": {
-        "projectUniqueName": "E:\\Dev\\VSISolucoes\\Khronus.Framework\\Net\\v2.5.9\\Khronus.Framework.Core.v2.5.9\\Khronus.Framework.Core.v2.5.9.csproj",
-        "projectName": "Khronus.Framework.Core.v2.5.9",
-        "projectPath": "E:\\Dev\\VSISolucoes\\Khronus.Framework\\Net\\v2.5.9\\Khronus.Framework.Core.v2.5.9\\Khronus.Framework.Core.v2.5.9.csproj",
-        "UsingMicrosoftNETSdk": false,
-        "frameworks": {
-          "net48": {
-            "projectReferences": {}
-          }
-        }
-      },
-      "frameworks": {
-        "net48": {}
-      }
-    },
-    "E:\\Dev\\VSISolucoes\\Khronus.Framework\\Net\\v2.5.9\\Khronus.Framework.DataAccess.v2.5.9\\Khronus.Framework.DataAccess.v2.5.9.csproj": {
-      "restore": {
-        "projectUniqueName": "E:\\Dev\\VSISolucoes\\Khronus.Framework\\Net\\v2.5.9\\Khronus.Framework.DataAccess.v2.5.9\\Khronus.Framework.DataAccess.v2.5.9.csproj",
-        "projectName": "Khronus.Framework.DataAccess.v2.5.9",
-        "projectPath": "E:\\Dev\\VSISolucoes\\Khronus.Framework\\Net\\v2.5.9\\Khronus.Framework.DataAccess.v2.5.9\\Khronus.Framework.DataAccess.v2.5.9.csproj",
-        "UsingMicrosoftNETSdk": false,
-        "frameworks": {
-          "net48": {
-            "projectReferences": {
-              "E:\\Dev\\VSISolucoes\\Khronus.Framework\\Net\\v2.5.9\\Khronus.Framework.Core.v2.5.9\\Khronus.Framework.Core.v2.5.9.csproj": {
-                "projectPath": "E:\\Dev\\VSISolucoes\\Khronus.Framework\\Net\\v2.5.9\\Khronus.Framework.Core.v2.5.9\\Khronus.Framework.Core.v2.5.9.csproj"
-              }
-            }
-          }
-        }
-      },
-      "frameworks": {
-        "net48": {}
       }
     }
   }

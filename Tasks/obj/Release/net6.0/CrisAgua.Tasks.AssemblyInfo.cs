@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CrisAgua.Tasks")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1682d0ea1169225e3112f0b5557dc3f4e07cd799")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f15efd36bfc2f8237da5c617312272ddc20852d2")]
 [assembly: System.Reflection.AssemblyProductAttribute("CrisAgua.Tasks")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CrisAgua.Tasks")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

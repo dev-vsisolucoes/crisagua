@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "8ckj7sZsbwg=",
+  "dgSpecHash": "6PBC9BIABgM=",
   "success": true,
   "projectFilePath": "E:\\Dev\\CrisAgua\\Projetos\\App\\Sync.Custom\\CrisAgua.Sync.Custom.csproj",
   "expectedPackageFiles": [
@@ -42,7 +42,7 @@
     {
       "code": "NU1903",
       "level": "Warning",
-      "message": "Package 'Newtonsoft.Json' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-5crp-9r3c-p9vr",
+      "message": "O pacote 'Newtonsoft.Json' 10.0.2 tem uma alta vulnerabilidade de gravidade conhecida, https://github.com/advisories/GHSA-5crp-9r3c-p9vr",
       "projectPath": "E:\\Dev\\CrisAgua\\Projetos\\App\\Sync.Custom\\CrisAgua.Sync.Custom.csproj",
       "warningLevel": 1,
       "filePath": "E:\\Dev\\CrisAgua\\Projetos\\App\\Sync.Custom\\CrisAgua.Sync.Custom.csproj",
@@ -58,7 +58,7 @@
     {
       "code": "NU1903",
       "level": "Warning",
-      "message": "Package 'Npgsql' 7.0.6 has a known high severity vulnerability, https://github.com/advisories/GHSA-x9vc-6hfv-hg8c",
+      "message": "O pacote 'Npgsql' 7.0.6 tem uma alta vulnerabilidade de gravidade conhecida, https://github.com/advisories/GHSA-x9vc-6hfv-hg8c",
       "projectPath": "E:\\Dev\\CrisAgua\\Projetos\\App\\Sync.Custom\\CrisAgua.Sync.Custom.csproj",
       "warningLevel": 1,
       "filePath": "E:\\Dev\\CrisAgua\\Projetos\\App\\Sync.Custom\\CrisAgua.Sync.Custom.csproj",

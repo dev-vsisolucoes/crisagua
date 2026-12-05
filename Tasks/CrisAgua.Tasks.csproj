@@ -26,6 +26,7 @@
     <PackageReference Include="System.Data.OleDb" Version="7.0.0" />
     <PackageReference Include="System.Data.SqlClient" Version="4.8.5" />
     <PackageReference Include="System.Data.SQLite" Version="1.0.118" />
+    <PackageReference Include="System.Linq.Async" Version="7.0.0" />
     <PackageReference Include="System.Management" Version="7.0.0" />
   </ItemGroup>
 
@@ -33,14 +34,14 @@
     <Reference Include="Khronus.Framework.Core.v2.5.9">
       <HintPath>..\..\..\VSISolucoes\Khronus.Framework\Net\v2.5.9\Khronus.Framework.Core.v2.5.9\bin\Debug\Khronus.Framework.Core.v2.5.9.dll</HintPath>
     </Reference>
-    <Reference Include="Khronus.Framework.DataAccess.v2.5.9">
-      <HintPath>..\..\..\VSISolucoes\Khronus.Framework\Net\v2.5.9\Khronus.Framework.DataAccess.v2.5.9\bin\Debug\Khronus.Framework.DataAccess.v2.5.9.dll</HintPath>
+    <Reference Include="Khronus.Framework.DataAccess.v2.5.10">
+      <HintPath>..\..\..\VSISolucoes\Khronus.Framework\Net\v2.5.10\Khronus.Framework.DataAccess.v2.5.10\bin\Debug\Khronus.Framework.DataAccess.v2.5.10.dll</HintPath>
     </Reference>
     <Reference Include="Oracle.ManagedDataAccess">
       <HintPath>..\..\..\Packages\Oracle.ManagedDataAccess.23.4.0\lib\net472\Oracle.ManagedDataAccess.dll</HintPath>
     </Reference>
-    <Reference Include="VSIntegra.Framework.v6.0.0.8">
-      <HintPath>..\..\..\VSISolucoes\VSIntegra\VSIntegra.Framework.v6.0.0.8\bin\Debug\net6.0\VSIntegra.Framework.v6.0.0.8.dll</HintPath>
+    <Reference Include="VSIntegra.Framework.v7.0.0">
+      <HintPath>..\..\..\VSISolucoes\VSIntegra\VSIntegra.Framework\VSIntegra.Framework.v7.0.0\bin\Debug\net6.0\VSIntegra.Framework.v7.0.0.dll</HintPath>
     </Reference>
   </ItemGroup>
 

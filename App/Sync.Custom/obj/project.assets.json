@@ -652,27 +652,6 @@
         "runtime": {
           "lib/net461/ZstdSharp.dll": {}
         }
-      },
-      "Khronus.Framework.Core.v2.5.9/1.0.0": {
-        "type": "project",
-        "compile": {
-          "bin/placeholder/Khronus.Framework.Core.v2.5.9.dll": {}
-        },
-        "runtime": {
-          "bin/placeholder/Khronus.Framework.Core.v2.5.9.dll": {}
-        }
-      },
-      "Khronus.Framework.DataAccess.v2.5.9/1.0.0": {
-        "type": "project",
-        "dependencies": {
-          "Khronus.Framework.Core.v2.5.9": "1.0.0"
-        },
-        "compile": {
-          "bin/placeholder/Khronus.Framework.DataAccess.v2.5.9.dll": {}
-        },
-        "runtime": {
-          "bin/placeholder/Khronus.Framework.DataAccess.v2.5.9.dll": {}
-        }
       }
     },
     ".NETFramework,Version=v4.7.2/win": {
@@ -1260,27 +1239,6 @@
         "runtime": {
           "lib/net461/ZstdSharp.dll": {}
         }
-      },
-      "Khronus.Framework.Core.v2.5.9/1.0.0": {
-        "type": "project",
-        "compile": {
-          "bin/placeholder/Khronus.Framework.Core.v2.5.9.dll": {}
-        },
-        "runtime": {
-          "bin/placeholder/Khronus.Framework.Core.v2.5.9.dll": {}
-        }
-      },
-      "Khronus.Framework.DataAccess.v2.5.9/1.0.0": {
-        "type": "project",
-        "dependencies": {
-          "Khronus.Framework.Core.v2.5.9": "1.0.0"
-        },
-        "compile": {
-          "bin/placeholder/Khronus.Framework.DataAccess.v2.5.9.dll": {}
-        },
-        "runtime": {
-          "bin/placeholder/Khronus.Framework.DataAccess.v2.5.9.dll": {}
-        }
       }
     },
     ".NETFramework,Version=v4.7.2/win-arm64": {
@@ -1867,27 +1825,6 @@
         },
         "runtime": {
           "lib/net461/ZstdSharp.dll": {}
-        }
-      },
-      "Khronus.Framework.Core.v2.5.9/1.0.0": {
-        "type": "project",
-        "compile": {
-          "bin/placeholder/Khronus.Framework.Core.v2.5.9.dll": {}
-        },
-        "runtime": {
-          "bin/placeholder/Khronus.Framework.Core.v2.5.9.dll": {}
-        }
-      },
-      "Khronus.Framework.DataAccess.v2.5.9/1.0.0": {
-        "type": "project",
-        "dependencies": {
-          "Khronus.Framework.Core.v2.5.9": "1.0.0"
-        },
-        "compile": {
-          "bin/placeholder/Khronus.Framework.DataAccess.v2.5.9.dll": {}
-        },
-        "runtime": {
-          "bin/placeholder/Khronus.Framework.DataAccess.v2.5.9.dll": {}
         }
       }
     },
@@ -2483,27 +2420,6 @@
         "runtime": {
           "lib/net461/ZstdSharp.dll": {}
         }
-      },
-      "Khronus.Framework.Core.v2.5.9/1.0.0": {
-        "type": "project",
-        "compile": {
-          "bin/placeholder/Khronus.Framework.Core.v2.5.9.dll": {}
-        },
-        "runtime": {
-          "bin/placeholder/Khronus.Framework.Core.v2.5.9.dll": {}
-        }
-      },
-      "Khronus.Framework.DataAccess.v2.5.9/1.0.0": {
-        "type": "project",
-        "dependencies": {
-          "Khronus.Framework.Core.v2.5.9": "1.0.0"
-        },
-        "compile": {
-          "bin/placeholder/Khronus.Framework.DataAccess.v2.5.9.dll": {}
-        },
-        "runtime": {
-          "bin/placeholder/Khronus.Framework.DataAccess.v2.5.9.dll": {}
-        }
       }
     },
     ".NETFramework,Version=v4.7.2/win-x86": {
@@ -3090,27 +3006,6 @@
         },
         "runtime": {
           "lib/net461/ZstdSharp.dll": {}
-        }
-      },
-      "Khronus.Framework.Core.v2.5.9/1.0.0": {
-        "type": "project",
-        "compile": {
-          "bin/placeholder/Khronus.Framework.Core.v2.5.9.dll": {}
-        },
-        "runtime": {
-          "bin/placeholder/Khronus.Framework.Core.v2.5.9.dll": {}
-        }
-      },
-      "Khronus.Framework.DataAccess.v2.5.9/1.0.0": {
-        "type": "project",
-        "dependencies": {
-          "Khronus.Framework.Core.v2.5.9": "1.0.0"
-        },
-        "compile": {
-          "bin/placeholder/Khronus.Framework.DataAccess.v2.5.9.dll": {}
-        },
-        "runtime": {
-          "bin/placeholder/Khronus.Framework.DataAccess.v2.5.9.dll": {}
         }
       }
     }
@@ -4301,21 +4196,10 @@
         "zstdsharp.port.0.7.1.nupkg.sha512",
         "zstdsharp.port.nuspec"
       ]
-    },
-    "Khronus.Framework.Core.v2.5.9/1.0.0": {
-      "type": "project",
-      "path": "../../../../VSISolucoes/Khronus.Framework/Net/v2.5.9/Khronus.Framework.Core.v2.5.9/Khronus.Framework.Core.v2.5.9.csproj",
-      "msbuildProject": "../../../../VSISolucoes/Khronus.Framework/Net/v2.5.9/Khronus.Framework.Core.v2.5.9/Khronus.Framework.Core.v2.5.9.csproj"
-    },
-    "Khronus.Framework.DataAccess.v2.5.9/1.0.0": {
-      "type": "project",
-      "path": "../../../../VSISolucoes/Khronus.Framework/Net/v2.5.9/Khronus.Framework.DataAccess.v2.5.9/Khronus.Framework.DataAccess.v2.5.9.csproj",
-      "msbuildProject": "../../../../VSISolucoes/Khronus.Framework/Net/v2.5.9/Khronus.Framework.DataAccess.v2.5.9/Khronus.Framework.DataAccess.v2.5.9.csproj"
     }
   },
   "projectFileDependencyGroups": {
     ".NETFramework,Version=v4.7.2": [
-      "Khronus.Framework.DataAccess.v2.5.9 >= 1.0.0",
       "MySql.Data >= 8.2.0",
       "Newtonsoft.Json >= 10.0.2",
       "Npgsql >= 7.0.6",
@@ -4356,11 +4240,8 @@
       },
       "frameworks": {
         "net472": {
-          "projectReferences": {
-            "E:\\Dev\\VSISolucoes\\Khronus.Framework\\Net\\v2.5.9\\Khronus.Framework.DataAccess.v2.5.9\\Khronus.Framework.DataAccess.v2.5.9.csproj": {
-              "projectPath": "E:\\Dev\\VSISolucoes\\Khronus.Framework\\Net\\v2.5.9\\Khronus.Framework.DataAccess.v2.5.9\\Khronus.Framework.DataAccess.v2.5.9.csproj"
-            }
-          }
+          "framework": "net472",
+          "projectReferences": {}
         }
       },
       "restoreAuditProperties": {
@@ -4371,6 +4252,7 @@
     },
     "frameworks": {
       "net472": {
+        "framework": "net472",
         "dependencies": {
           "MySql.Data": {
             "target": "Package",
@@ -4419,7 +4301,7 @@
       "code": "NU1903",
       "level": "Warning",
       "warningLevel": 1,
-      "message": "Package 'Newtonsoft.Json' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-5crp-9r3c-p9vr",
+      "message": "O pacote 'Newtonsoft.Json' 10.0.2 tem uma alta vulnerabilidade de gravidade conhecida, https://github.com/advisories/GHSA-5crp-9r3c-p9vr",
       "libraryId": "Newtonsoft.Json",
       "targetGraphs": [
         ".NETFramework,Version=v4.7.2",
@@ -4433,7 +4315,7 @@
       "code": "NU1903",
       "level": "Warning",
       "warningLevel": 1,
-      "message": "Package 'Npgsql' 7.0.6 has a known high severity vulnerability, https://github.com/advisories/GHSA-x9vc-6hfv-hg8c",
+      "message": "O pacote 'Npgsql' 7.0.6 tem uma alta vulnerabilidade de gravidade conhecida, https://github.com/advisories/GHSA-x9vc-6hfv-hg8c",
       "libraryId": "Npgsql",
       "targetGraphs": [
         ".NETFramework,Version=v4.7.2",
