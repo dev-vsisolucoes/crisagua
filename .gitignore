@@ -49,3 +49,54 @@ Thumbs.db
 *.wmv
 
 /AppWeb/AppWeb/BackEnd/nbproject/private/
+
+# >>> padrao-vsi (gerado por fix-gitignore.ps1) >>>
+# Build / dependencias
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+node_modules/
+.vs/
+.idea/
+*.user
+*.suo
+*.pdb
+TestResults/
+__pycache__/
+*.pyc
+# Logs e lixo do sistema
+*.log
+npm-debug.log*
+Thumbs.db
+.DS_Store
+# Arquivos sensiveis
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.pem
+*.key
+*.jks
+*.keystore
+*.cer.key
+id_rsa
+id_rsa.*
+id_ed25519*
+credentials.json
+client_secret*.json
+service-account*.json
+secrets.json
+*.publishsettings
+appsettings.*.local.json
+# Arquivos grandes (limite do GitHub: 100 MB)
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.bak
+*.dmp
+# <<< padrao-vsi <<<
